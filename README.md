@@ -103,6 +103,14 @@ Created visualizations to examine:
 
 These findings describe associations within the dataset and do not establish that tenure alone causes salary increases.
 
+## Visualizations
+
+### Median Base Pay by Employee Tenure
+![Median Base Pay by Employee Tenure](images/median_base_pay_by_tenure.png)
+
+### Employee Tenure and Base Pay
+![Employee Tenure and Base Pay](images/tenure_vs_base_pay.png)
+
 ## Project Files
 
 | File | Description |
