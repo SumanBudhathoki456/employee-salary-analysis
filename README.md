@@ -181,4 +181,5 @@ Through this project, I applied practical skills in data cleaning, exploratory d
 ---
 
 **Author:** Suman Budhathoki
+
 **Course:** CS625 – Data Visualization
