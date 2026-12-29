@@ -144,6 +144,33 @@ jupyter notebook employee_salary_analysis.ipynb
 - Correlation does not establish causation.
 - Tenure calculations depend on the selected analysis date.
 
+## Data Source and Disclaimer
+
+**Original Data Source:** [City of Virginia Beach Open Data Portal](https://data.virginiabeach.gov/datasets/33c808ff26ed445c88de2b3f1fc4929e/explore)
+
+**Dataset:** Employee Salaries
+
+**Published by:** Human Resources Department, City of Virginia Beach
+
+**Dataset Description:** This dataset provides pay information for City employees by classification title.
+
+**Data Usage:** The original dataset was downloaded from the City of Virginia Beach Open Data Portal and modified for this academic project. Modifications include data cleaning, filtering, tenure calculations, and statistical analysis.
+
+### Official Disclaimer
+
+The data made available here has been modified for use from its original source, which is the City of Virginia Beach. Neither the City of Virginia Beach nor the Office of the Chief Information Officer (CIO) makes any claims as to the completeness, timeliness, accuracy or content of any data contained in this application; makes any representation of any kind, including, but not limited to, warranty of the accuracy or fitness for a particular use; nor are any such warranties to be implied or inferred with respect to the information or data furnished herein. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the web feed is being used at one's own risk.
+
+### Data Publisher
+
+City of Virginia Beach  
+Human Resources Department  
+2405 Courthouse Drive  
+Virginia Beach, VA 23456
+
+**Dataset Contact:** Human Resources Department
+
+**Source Terms:** [City of Virginia Beach Open Data Terms of Use](https://data.virginiabeach.gov/datasets/33c808ff26ed445c88de2b3f1fc4929e/about)
+
 ## Conclusion
 
 This project demonstrates how Python, statistical analysis, and data visualization can be used to investigate employee compensation patterns.
