@@ -144,19 +144,18 @@ jupyter notebook employee_salary_analysis.ipynb
 - Correlation does not establish causation.
 - Tenure calculations depend on the selected analysis date.
 
-## Data Source and Disclaimer
+## Data Source and Usage
 
-**Original Data Source:** [City of Virginia Beach Open Data Portal](https://data.virginiabeach.gov/datasets/33c808ff26ed445c88de2b3f1fc4929e/explore)
+**Original Source:** City of Virginia Beach – Human Resources Department
 
-**Dataset:** Employee Salaries
+- [View Employee Salaries Dataset](https://data.virginiabeach.gov/datasets/33c808ff26ed445c88de2b3f1fc4929e_0/explore)
+- [Download Original Dataset (CSV)](https://data.virginiabeach.gov/datasets/33c808ff26ed445c88de2b3f1fc4929e_0.csv)
 
-**Published by:** Human Resources Department, City of Virginia Beach
+The dataset is publicly available through the City of Virginia Beach Open Data Portal. It contains employee pay information by classification title.
 
-**Dataset Description:** This dataset provides pay information for City employees by classification title.
+The original dataset was downloaded and modified for this academic project. Modifications include data cleaning, filtering, tenure calculations, and statistical analysis.
 
-**Data Usage:** The original dataset was downloaded from the City of Virginia Beach Open Data Portal and modified for this academic project. Modifications include data cleaning, filtering, tenure calculations, and statistical analysis.
-
-### Official Disclaimer
+### Official City of Virginia Beach Disclaimer
 
 The data made available here has been modified for use from its original source, which is the City of Virginia Beach. Neither the City of Virginia Beach nor the Office of the Chief Information Officer (CIO) makes any claims as to the completeness, timeliness, accuracy or content of any data contained in this application; makes any representation of any kind, including, but not limited to, warranty of the accuracy or fitness for a particular use; nor are any such warranties to be implied or inferred with respect to the information or data furnished herein. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the web feed is being used at one's own risk.
 
